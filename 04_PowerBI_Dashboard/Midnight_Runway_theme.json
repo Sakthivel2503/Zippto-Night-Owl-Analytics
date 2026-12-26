@@ -1,0 +1,46 @@
+
+{
+  "name": "Zippto Night Owl",
+  "dataColors": [
+    "#A142F4",
+    "#27C7F5",
+    "#7B61FF",
+    "#F5C451",
+    "#35D6A5",
+    "#F26B9B",
+    "#558BFF",
+    "#B68CFF"
+  ],
+  "background": "#050D25",
+  "foreground": "#F5F7FF",
+  "tableAccent": "#A142F4",
+  "good": "#35D6A5",
+  "neutral": "#F5C451",
+  "bad": "#FF647C",
+  "maximum": "#A142F4",
+  "center": "#27C7F5",
+  "minimum": "#14254A",
+  "null": "#68758F",
+  "textClasses": {
+    "title": {
+      "fontFace": "Aptos Display",
+      "fontSize": 14,
+      "color": "#FFFFFF"
+    },
+    "callout": {
+      "fontFace": "Aptos Display",
+      "fontSize": 28,
+      "color": "#FFFFFF"
+    },
+    "label": {
+      "fontFace": "Aptos",
+      "fontSize": 10,
+      "color": "#D7E2FF"
+    },
+    "header": {
+      "fontFace": "Aptos",
+      "fontSize": 12,
+      "color": "#FFFFFF"
+    }
+  }
+}
