@@ -145,6 +145,6 @@ Detailed SQL analysis, experiment results, CFO recommendation and AI usage asses
 
 **Zippto – Night Owl Analytics**
 
-
+[04_PowerBI_Dashboard/Page_1.png]
 
 End-to-end Business Analytics Project | Python • MySQL • Power BI
